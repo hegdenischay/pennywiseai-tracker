@@ -252,7 +252,7 @@ class HSBCBankParser : BankParser() {
             (lowerMessage.contains("credit card") && lowerMessage.contains("used at")) ||
             (lowerMessage.contains("thank you for using") && lowerMessage.contains("card")) ||
             (lowerMessage.contains("debit card") && lowerMessage.contains("for inr")) ||
-            (lowerMessage.contains("inr") && lowerMessage.contains("account"))
+            (lowerMessage.contains("inr") && lowerMessage.contains("account") && !lowerMessage.contains("OTP valid for"))
         ) {
             return true
         }
